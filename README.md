@@ -4,7 +4,7 @@
 
 ### Java · Spring Boot · APIs REST
 
-Estudante de Técnico em Informática para Internet na WEG, com foco em construir APIs seguras, bem estruturadas e em evoluir para o desenvolvimento full stack.
+Estudante de Automação e conectividade na WEG, com foco em construir APIs seguras, bem estruturadas e em evoluir para o desenvolvimento full stack.
 
 </div>
 
